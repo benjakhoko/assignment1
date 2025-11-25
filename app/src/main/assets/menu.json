@@ -1,0 +1,51 @@
+{
+  "Monday": [
+    { "name": "Pancakes", "description": "Fluffy pancakes with syrup", "calories": 450, "price": 5.99 },
+    { "name": "Oatmeal", "description": "Healthy oatmeal with fruit", "calories": 250, "price": 4.50 },
+    { "name": "Breakfast Burrito", "description": "Sausage, egg, and cheese burrito", "calories": 600, "price": 6.50 },
+    { "name": "Fruit Smoothie", "description": "Mixed berry smoothie", "calories": 300, "price": 5.00 },
+    { "name": "Bagel with Cream Cheese", "description": "Toasted bagel with cream cheese", "calories": 350, "price": 3.50 }
+  ],
+  "Tuesday": [
+    { "name": "Chicken Sandwich", "description": "Grilled chicken sandwich with lettuce and tomato", "calories": 500, "price": 7.50 },
+    { "name": "Caesar Salad", "description": "Classic Caesar salad with chicken", "calories": 400, "price": 8.00 },
+    { "name": "Tomato Soup", "description": "Creamy tomato soup with a side of bread", "calories": 300, "price": 4.50 },
+    { "name": "Tuna Melt", "description": "Toasted tuna melt with cheddar cheese", "calories": 550, "price": 6.75 },
+    { "name": "Veggie Burger", "description": "Black bean veggie burger with avocado", "calories": 450, "price": 7.25 }
+  ],
+  "Wednesday": [
+    { "name": "Spaghetti and Meatballs", "description": "Classic spaghetti with marinara and meatballs", "calories": 700, "price": 9.50 },
+    { "name": "Fettuccine Alfredo", "description": "Creamy fettuccine Alfredo with chicken", "calories": 800, "price": 10.00 },
+    { "name": "Lasagna", "description": "Hearty meat lasagna", "calories": 750, "price": 9.75 },
+    { "name": "Pizza", "description": "Pepperoni pizza with a side salad", "calories": 600, "price": 8.50 },
+    { "name": "Garlic Bread", "description": "Toasted garlic bread with marinara sauce", "calories": 300, "price": 4.00 }
+  ],
+  "Thursday": [
+    { "name": "Tacos", "description": "Three tacos with your choice of meat", "calories": 600, "price": 8.00 },
+    { "name": "Burrito Bowl", "description": "Burrito bowl with rice, beans, and chicken", "calories": 700, "price": 9.00 },
+    { "name": "Quesadilla", "description": "Cheese quesadilla with a side of salsa and sour cream", "calories": 500, "price": 7.50 },
+    { "name": "Nachos", "description": "Loaded nachos with cheese, beans, and jalapenos", "calories": 800, "price": 9.50 },
+    { "name": "Chips and Salsa", "description": "Basket of chips with a side of salsa", "calories": 300, "price": 3.50 }
+  ],
+  "Friday": [
+    { "name": "Fish and Chips", "description": "Beer-battered fish and chips", "calories": 900, "price": 11.00 },
+    { "name": "Clam Chowder", "description": "Creamy New England clam chowder", "calories": 400, "price": 6.00 },
+    { "name": "Shrimp Scampi", "description": "Shrimp scampi with linguine", "calories": 700, "price": 12.00 },
+    { "name": "Fish Tacos", "description": "Three fish tacos with cabbage and chipotle sauce", "calories": 600, "price": 9.50 },
+    { "name": "Crab Cakes", "description": "Two crab cakes with a side of remoulade", "calories": 500, "price": 10.50 }
+  ],
+  "Saturday": [
+    { "name": "Steak", "description": "Grilled steak with a baked potato", "calories": 1000, "price": 15.00 },
+    { "name": "Ribs", "description": "BBQ ribs with a side of coleslaw", "calories": 1200, "price": 14.00 },
+    { "name": "Pulled Pork Sandwich", "description": "Pulled pork sandwich with a side of fries", "calories": 900, "price": 10.00 },
+    { "name": "Mac and Cheese", "description": "Creamy mac and cheese with bacon", "calories": 700, "price": 8.50 },
+    { "name": "Cornbread", "description": "A slice of cornbread with honey butter", "calories": 300, "price": 3.00 }
+  ],
+  "Sunday": [
+    { "name": "Roast Chicken", "description": "Roasted chicken with mashed potatoes and gravy", "calories": 800, "price": 12.00 },
+    { "name": "Pot Roast", "description": "Slow-cooked pot roast with carrots and potatoes", "calories": 900, "price": 13.00 },
+    { "name": "Chicken Pot Pie", "description": "Creamy chicken pot pie with a flaky crust", "calories": 700, "price": 9.50 },
+    { "name": "Mashed Potatoes", "description": "A side of creamy mashed potatoes", "calories": 300, "price": 4.00 },
+    { "name": "Green Beans", "description": "A side of steamed green beans", "calories": 100, "price": 3.50 }
+  ]
+}
